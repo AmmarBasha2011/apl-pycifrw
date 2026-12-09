@@ -1,20 +1,20 @@
 {
-  "name": "pycifrw",
-  "package": "PyCifRW",
-  "version": "1.0.0",
-  "title": "مكتبة pycifrw — مكتبة CifFile للغة APL للغة APL",
-  "description": "مكتبة CifFile للغة APL. كلمات عربية للغة APL تلف حزمة CifFile.",
-  "entry": "pycifrw_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "PyCifRW"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pycifrw"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pycifrw"
+ "name": "pycifrw",
+ "package": "PyCifRW",
+ "version": "1.0.0",
+ "title": "مكتبة pycifrw للغة APL",
+ "description": "مكتبة CifFile للغة APL. كلمات عربية للغة APL تلف حزمة CifFile.",
+ "entry": "pycifrw_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "PyCifRW"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pycifrw"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pycifrw"
 }
